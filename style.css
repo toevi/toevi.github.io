@@ -87,3 +87,7 @@ footer .fine { grid-column: 1 / -1; margin: 0; color: #8e929c; }
 /* App icons drawn on a white tile (e.g. RadioAndroid): keep the whole icon visible inside the disc */
 .mono.light { background: #fff; }
 .mono.light img { object-fit: contain; padding: 6px; border-radius: 0; }
+
+/* App icon in the product header: the icon has its own rounded-square shape, no disc frame */
+.mono.app { background: none; border: 0; border-radius: 22%; overflow: hidden; }
+.mono.app img { border-radius: 0; object-fit: contain; }
