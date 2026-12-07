@@ -22,6 +22,11 @@ a { color: var(--accent); }
 .top .brand img { width: 34px; height: 34px; }
 .top nav a { color: #d6d6d6; text-decoration: none; }
 .top nav a:hover { color: var(--gold); }
+/* Phones: product links already sit in the hero chips, keep only brand, About and language in the bar */
+@media (max-width: 760px) { .top .nav-product { display: none; } }
+
+/* Keyboard focus: visible on dark and light backgrounds */
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
 
 /* Hero */
 .hero { background: radial-gradient(circle at 75% 40%, #23252d 0, var(--ink) 60%); color: #f4f4f4; }
@@ -32,7 +37,7 @@ a { color: var(--accent); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .chips a { padding: 6px 14px; border-radius: 999px; border: 1px solid #3a3d47; color: #f2f2f2; text-decoration: none; font-size: .93rem; }
 .chips a:hover { border-color: var(--gold); color: var(--gold); }
-@media (max-width: 760px) { .hero .wrap { grid-template-columns: 1fr; text-align: center; } .hero .logo { grid-row: 1; width: 200px; } .hero p { margin-inline: auto; } .chips { justify-content: center; } }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: 1fr; text-align: center; } .hero .logo { grid-row: 1; width: 160px; } .hero p { margin-inline: auto; } .chips { justify-content: center; } }
 
 /* Product sections */
 section.product { padding: 56px 0 8px; scroll-margin-top: 8px; }
@@ -62,7 +67,8 @@ h3.dl { margin: 32px 0 12px; font-size: 1.15rem; }
 .dl-card .links { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
 .btn { display: inline-block; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--accent); text-decoration: none; font-size: .93rem; color: var(--accent); }
 .btn.primary { background: var(--accent); color: var(--accent-text); font-weight: 600; }
-.btn.primary:hover { filter: brightness(1.08); }
+.btn:hover { background: rgba(180, 124, 0, .12); }
+.btn.primary:hover { background: var(--accent); filter: brightness(1.08); }
 code { font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: .9em; background: rgba(127, 127, 127, .14); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 
 hr.sep { border: 0; border-top: 1px solid var(--line); margin: 48px 0 0; }
