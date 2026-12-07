@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="theme-color" content="#0d0d10">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>tmfgroup: RadioAndroid, CUE Divider, WOL Manager, WinMD</title>
-<meta name="description" content="tmfgroup apps: RadioAndroid internet radio for Android, Windows and Linux, CUE Divider, WOL Manager and WinMD.">
+<title>tmfgroup: RadioAndroid, CUE Divider, WOL Manager, WinMD, Song Generator</title>
+<meta name="description" content="tmfgroup apps: RadioAndroid internet radio for Android, Windows and Linux, CUE Divider, WOL Manager, WinMD and Song Generator.">
 <link rel="canonical" href="https://tmfgroup.dev/">
 <link rel="alternate" hreflang="en" href="https://tmfgroup.dev/">
 <link rel="alternate" hreflang="pl" href="https://tmfgroup.dev/pl.html">
@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://tmfgroup.dev/">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="tmfgroup">
-<meta property="og:description" content="RadioAndroid, CUE Divider, WOL Manager and WinMD.">
+<meta property="og:description" content="RadioAndroid, CUE Divider, WOL Manager, WinMD and Song Generator.">
 <meta property="og:image" content="https://tmfgroup.dev/logo.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -30,6 +30,7 @@
       <a class="nav-product" href="#cue-divider">CUE Divider</a>
       <a class="nav-product" href="#wol-manager">WOL Manager</a>
       <a class="nav-product" href="#winmd">WinMD</a>
+      <a class="nav-product" href="#song-generator">Song Generator</a>
       <a href="#about">About</a>
       <a href="pl.html" lang="pl">Polski</a>
     </nav>
@@ -40,12 +41,13 @@
   <div class="wrap">
     <div>
       <h1>tmfgroup</h1>
-      <p>A family group making apps for Android, Windows and Linux. Internet radio for the phone, the car and the desktop, a precise tool for your music collection, and two small utilities for Windows.</p>
+      <p>A family group making apps for Android, Windows and Linux. Internet radio for the phone, the car and the desktop, a precise tool for your music collection, a song generator that runs on your own PC, and two small utilities for Windows.</p>
       <div class="chips">
         <a href="#radioandroid">RadioAndroid</a>
         <a href="#cue-divider">CUE Divider</a>
         <a href="#wol-manager">WOL Manager</a>
         <a href="#winmd">WinMD</a>
+        <a href="#song-generator">Song Generator</a>
         <a href="#about">About tmfgroup</a>
       </div>
     </div>
@@ -207,6 +209,40 @@
       <div class="links">
         <a class="btn primary" href="https://github.com/toevi/WinMD/releases/latest">Download</a>
         <a class="btn" href="https://github.com/toevi/WinMD">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- Song Generator -->
+<section class="product" id="song-generator">
+  <div class="product-head">
+    <span class="mono" aria-hidden="true">SG</span>
+    <div><h2>Song Generator</h2><p class="platforms">Windows 10/11 · NVIDIA graphics card with CUDA</p></div>
+  </div>
+  <p class="lead">A song generator that runs on your own computer. Pick a genre and a mood, optionally write the lyrics, and the app writes the words and composes the track. No cloud and no account.</p>
+
+  <div class="split">
+    <figure><img class="shot" src="https://raw.githubusercontent.com/toevi/Song-Generator/master/docs/screenshot-en.png" width="1700" height="950" alt="Song Generator main window" loading="lazy"></figure>
+    <ul class="features">
+      <li><b>Lyrics</b>: Gemma 4 12B writes the words, fills a template while keeping your lines, or fits your own lyrics into verses and choruses, and suggests a title.</li>
+      <li><b>Music</b>: ACE-Step 1.5 composes a track up to 5 minutes long, MP3 or WAV, sung in Polish, English, Italian, German, Spanish or French, or instrumental only.</li>
+      <li><b>Control</b>: tempo, key, time signature, diffusion steps, seed and style words, all with an automatic default.</li>
+      <li><b>Engine</b>: KoboldCpp with CUDA, started and switched by the app; a monitor window shows GPU, CPU and RAM.</li>
+      <li><b>Polish and English</b> interface with built-in help.</li>
+    </ul>
+  </div>
+
+  <h3 class="dl">Get Song Generator</h3>
+  <div class="downloads">
+    <div class="dl-card">
+      <h4>Windows</h4>
+      <p>Runs from source with Python 3.12; the models (about 19 GB) are downloaded separately. Tested on an RTX 4070 12 GB.</p>
+      <div class="links">
+        <a class="btn primary" href="https://github.com/toevi/Song-Generator">GitHub</a>
+        <a class="btn" href="https://youtu.be/_ENoNxXPGgs">Video</a>
       </div>
     </div>
   </div>
