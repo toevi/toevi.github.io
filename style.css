@@ -84,3 +84,6 @@ footer .fine { grid-column: 1 / -1; margin: 0; color: #8e929c; }
 .about .lead { margin: 10px 0; }
 .about .support { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 10px; }
 .about .note { color: var(--muted); font-style: italic; margin: 0; }
+/* App icons drawn on a white tile (e.g. RadioAndroid): keep the whole icon visible inside the disc */
+.mono.light { background: #fff; }
+.mono.light img { object-fit: contain; padding: 6px; border-radius: 0; }
